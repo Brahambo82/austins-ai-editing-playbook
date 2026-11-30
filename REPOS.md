@@ -1,6 +1,6 @@
 # Repos: what to install, what each one does, what to skip
 
-Verdicts come from actually using this stack on real talking-head edits, plus a review on 2026-11-23 of an 18-repo list that circulated on X (@0xsoul, "18 GitHub repos replaced After Effects"). Do not install everything. The core stack is small on purpose.
+Verdicts come from actually using this stack on real talking-head edits, plus a review on 2026-11-23 of an 18-repo list that circulated on X (@0xsoul, "18 GitHub repos replaced After Effects"). The rembg, Real-ESRGAN, and mg-styles-15 verdicts below come from a hands-on test on 2026-11-29, run on real files from this workflow. Do not install everything. The core stack is small on purpose.
 
 ## Tier 1: The core stack (install these)
 
@@ -19,7 +19,9 @@ Verdicts come from actually using this stack on real talking-head edits, plus a 
 | WhisperX - https://github.com/m-bain/whisperX | Even tighter word alignment for captions, timed to the millisecond | If faster-whisper caption timing ever feels loose. Same job, finer alignment. |
 | HyperFrames - https://github.com/heygen-com/hyperframes (HeyGen) | HTML/CSS/GSAP compositions rendered to MP4: embedded captions, talking-head recuts, motion graphics | A second animation engine, good for HTML-native graphics and reference-reel style matching. Heavier setup than Remotion; pick one animation engine to start, not both. |
 | motion-design-skill - https://github.com/LottieFiles/motion-design-skill | Motion timing and easing like a trained animator | Animation polish: entrances, easing, and timing that do not look robotic. |
-| mg-styles-15 - https://github.com/Vincentwei1021/mg-styles-15 | 15 motion-graphic styles, one prompt each | Fast way to give on-screen graphics a consistent, designed look. |
+| mg-styles-15 - https://github.com/Vincentwei1021/mg-styles-15 | 15 motion-graphic styles, one prompt each | Fast way to give on-screen graphics a consistent, designed look. Tested 2026-11-29: rendered the flat-vector demo end to end and the end card looks studio-made. One catch: the repo ships no fonts, and the demos will not run until you place the font files listed in its assets/fonts/README.md. The prompts are the real asset; the demos are proof. |
+| rembg - https://github.com/danielgatis/rembg | Removes the background from an image in one command, with a real transparency channel | Tested 2026-11-29: the cleanest cutouts this workflow has produced, crisp edges on a hard subject where color keying fails. Use the u2net model; the current default model is a 1 GB heavyweight that can choke a small machine. For overlays, thumbnails, and cutouts. |
+| Real-ESRGAN - https://github.com/xinntao/Real-ESRGAN | AI upscaling and sharpening, 4x | Tested 2026-11-29: rebuilt a 270px image to 1080px with fine detail nearly at original quality, far beyond plain resizing. Use it to rescue soft crops, stills, and screen footage. It invents plausible detail, so go easy on faces. The stock install is fragile; a small standalone loader for the official weights works. |
 | reanimate - https://github.com/NiazMorshed2007/reanimate | Rebuild an animation you saw, frame by frame | When you have a reference animation and want your AI to recreate the move, not invent one. |
 | blender-skills - https://github.com/EL4CTEO/blender-skills | Agent-usable Blender techniques | Only if you do 3D. Powerful, easy to over-invest in. |
 | Manim - https://github.com/ManimCommunity/manim | Math, formulas, and diagrams as smooth animation | Explainer videos where a diagram needs to build step by step. |
