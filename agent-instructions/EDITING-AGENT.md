@@ -315,3 +315,13 @@ order:
 A model that cannot finish renders nothing and scores zero on
 functionality, however good its plan sounds. Finish a simpler clean
 edit over an ambitious broken one, every time.
+
+## 15. Story rules (added 2026-11-29, from Tuan Le's storytelling framework)
+
+Every video gets the viewer through five steps: Stop, Stay, Feel, Finish, Send. The script side of these rules lives in the Kallaway Content Playbook. These are the editor's jobs.
+
+- Stop: the first frame has to read instantly. Inside the first 2 seconds the viewer should know where we are, who this is, and what to watch for. If the opening frame is confusing, fix the opening. Do not expect patience.
+- Stay: open the question visually and do not answer it early. Hold the payoff shot, the result, or the reveal until the end. A familiar format with an outcome the viewer cannot predict is the goal. If the middle plays out exactly the way anyone would guess, add a pattern break (angle change, insert, zoom, graphic) and win the attention back.
+- Feel: cut toward what the viewer can picture and what is about their life. A feature on screen is layer 1. Show what the feature changes for the person watching.
+- Finish: if a frame is not giving the viewer new information, cut it. Check every setup for its payoff: anything shown early (a prop, a claim, a question on screen) must pay off before the video ends, or it comes out. Beats connect with "but" or "therefore." If two clips only connect with "and then," one of them is probably dead weight.
+- Send: before export, say what the video is in one sentence. If you cannot, the cut is not done. Land the ending on a strong emotion, humor or surprise, because people share what makes them look good to a friend.
